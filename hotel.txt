@@ -1,0 +1,33 @@
+WBS,Task Name,Duration (days),Start,Finish,Predecessors,Resources
+1,Hotel PMS Projekt,78,2026-03-02 08:00,2026-06-17 17:00,,
+
+1.1,Inicijacija i planiranje,10,2026-03-02 08:00,2026-03-13 17:00,,
+1.1.1,Analiza potreba hotela,4,2026-03-02 08:00,2026-03-05 17:00,,Project manager; Hotel manager
+1.1.2,Definiranje funkcionalnosti,4,2026-03-06 08:00,2026-03-11 17:00,1.1.1,Project manager; Business analyst
+1.1.3,Izrada projektne dokumentacije i plana,2,2026-03-12 08:00,2026-03-13 17:00,1.1.2,Dokumentarist; Project manager
+
+1.2,Analiza i dizajn sustava,18,2026-03-16 08:00,2026-04-08 17:00,1.1.3,
+1.2.1,Arhitektura sustava,5,2026-03-16 08:00,2026-03-20 17:00,1.1.3,Solution architect
+1.2.2,Dizajn baze podataka,5,2026-03-23 08:00,2026-03-27 17:00,1.2.1,Backend developer
+1.2.3,UX/UI dizajn,5,2026-03-30 08:00,2026-04-03 17:00,1.2.2,UI/UX dizajner
+1.2.4,Dizajn integracija,3,2026-04-06 08:00,2026-04-08 17:00,1.2.3,Backend developer
+
+1.3,Implementacija,30,2026-04-09 08:00,2026-05-20 17:00,1.2.4,
+1.3.1,Backend razvoj (rezervacije i sobe),10,2026-04-09 08:00,2026-04-22 17:00,1.2.4,Backend developer
+1.3.2,Frontend razvoj (recepcija),8,2026-04-13 08:00,2026-04-22 17:00,1.2.4,Frontend developer
+1.3.3,Modul naplate i računa,5,2026-04-23 08:00,2026-04-29 17:00,1.3.1,Backend developer
+1.3.4,Modul upravljanja sobama,4,2026-04-30 08:00,2026-05-05 17:00,1.3.3,Backend developer
+1.3.5,Integracija s booking portalima,5,2026-05-06 08:00,2026-05-12 17:00,1.3.4,Backend developer
+1.3.6,Sustav prava pristupa i sigurnosti,3,2026-05-13 08:00,2026-05-15 17:00,1.3.5,Backend developer
+1.3.7,Izvještaji i analitika,5,2026-05-14 08:00,2026-05-20 17:00,1.3.3,Backend developer; Data analyst
+
+1.4,Testiranje i validacija,10,2026-05-21 08:00,2026-06-03 17:00,1.3.7,
+1.4.1,Jedinično testiranje,3,2026-05-21 08:00,2026-05-25 17:00,1.3.7,Backend; Frontend
+1.4.2,Integracijsko testiranje,3,2026-05-26 08:00,2026-05-28 17:00,1.4.1,QA tester
+1.4.3,UAT testiranje s recepcijom,4,2026-05-29 08:00,2026-06-03 17:00,1.4.2,Recepcija; QA tester
+
+1.5,Dokumentacija i implementacija,10,2026-06-04 08:00,2026-06-17 17:00,1.4.3,
+1.5.1,Tehnička dokumentacija,3,2026-06-04 08:00,2026-06-08 17:00,1.4.3,Dokumentarist
+1.5.2,Korisnička dokumentacija,3,2026-06-09 08:00,2026-06-11 17:00,1.5.1,Dokumentarist
+1.5.3,Edukacija zaposlenika,2,2026-06-12 08:00,2026-06-15 17:00,1.5.2,Project manager
+1.5.4,Produkcijsko puštanje u rad,2,2026-06-16 08:00,2026-06-17 17:00,1.5.3,Dev team
